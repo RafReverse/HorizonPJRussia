@@ -1,0 +1,12 @@
+[package]
+name = "horizon_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"] 
+
+[dependencies]
+godot = { git = "https://github.com/godot-rust/gdext", branch = "master" }
+enet = "0.3"
+sciter-rs = "0.5"
